@@ -1,0 +1,65 @@
+# --- Секреты и переменные окружения ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# --- Учётные данные и авторизация ---
+auth.json
+credentials.json
+*.token
+secrets/
+
+# --- Локальное состояние Hermes (проверьте путь после установки) ---
+.hermes/
+
+# --- Базы данных SQLite и их WAL/SHM ---
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+
+# --- Логи, временные файлы, кэш ---
+*.log
+*.tmp
+tmp/
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+
+# --- Сессии агентов, состояние, резервные копии ---
+sessions/
+*.session
+backups/
+*.bak
+*.backup
+
+# --- Claude Code: локальные настройки ---
+.claude/settings.local.json
+
+# --- Точечные локальные настройки редакторов (сами каталоги не исключаются) ---
+.vscode/settings.local.json
+.vscode/*.local.json
+.idea/workspace.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+
+# --- Служебные файлы ОС и редакторов ---
+.DS_Store
+Thumbs.db
+*.swp
+*~
